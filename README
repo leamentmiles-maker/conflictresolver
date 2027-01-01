@@ -1,0 +1,25 @@
+kali linux instructions
+# Install Ollama (if not already installed)
+curl -fsSL https://ollama.com/install.sh | sh
+
+# Start the Ollama service
+sudo systemctl start ollama
+# (or just run: ollama serve & )
+
+# Pull at least one model (examples)
+ollama pull llama3.1
+ollama pull deepseek-r1
+ollama pull qwen2.5
+
+# Install Python dependencies
+pip install customtkinter ollama
+
+
+
+on windows powershell
+# Download Ollama for Windows from https://ollama.com/download
+# Then in PowerShell:
+ollama pull llama3.1
+
+# Install Python dependencies
+pip install customtkinter ollama
